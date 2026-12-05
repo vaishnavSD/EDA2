@@ -1,0 +1,8 @@
+# Large source datasets are kept locally and not published to GitHub.
+credit_risk_applicants.csv
+credit_risk_previous_loans.csv
+
+# Editor and Python-generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
